@@ -86,7 +86,63 @@ TOOLS
 * Lens/glass cleaning cloth
 * Glass cleaning alcohol wipes
 * wire stripper
-* 
+
+DEF CON TOOLKIT
+1. ELECTRICAL TESTING EQUIPMENT
+- Digital multimeter (DMM)
+- Multimeter test leads and probes
+- GFCI outlet tester
+- Non-contact voltage tester
+- USB power meter
+- Electrical test accessories
+- Portable oscilloscope
+- Logic analyzer
+- USB-to-serial adapter
+- UART adapter
+- SPI/I2C testing accessories
+- Electronic component tweezers (ESD-safe)
+- ESD-safe work mat
+- ESD wrist strap
+- Digital calipers
+- Small inspection flashlight
+- Precision screwdriver kit
+- Electronics repair toolkit
+- Precision pliers
+- Wire cutters
+- Wire strippers
+- Flush cutters
+- Tweezers (ESD-safe)
+- Small parts organizer
+- Component storage containers
+- Assorted screws and fasteners
+- Assorted electronic connectors
+- Soldering iron (where permitted)
+- Solder
+- Desoldering pump (where permitted)
+- Desoldering braid (where permitted)
+- Ethernet cable tester
+- RJ45 crimping tool
+- Ethernet cable stripper
+- Ethernet loopback adapter
+- Portable network switch
+- Wi-Fi adapter capable of monitor mode
+- Fiber optic visual fault locator (where permitted)
+- Assorted networking adapters
+- Fiber optic cleaning accessories
+- Rechargeable batteries
+- Electrical tape
+- Labeling tape
+- Protective equipment
+- Compact tool pouch
+- Small equipment organizer
+- Portable oscilloscope
+- Logic analyzer
+- Signal generator (where permitted)
+- SDR (software-defined radio)
+- SDR antennas (where permitted)
+- RF testing accessories
+- Frequency counter
+- Antenna analyzer
 
 HYDRATION & FOOD
 * Refillable water bottle
