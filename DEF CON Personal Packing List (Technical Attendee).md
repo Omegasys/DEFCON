@@ -1,7 +1,6 @@
 DEF CON PERSONAL PACKING LIST
 
 IDENTIFICATION & MONEY
-
 * Hotel room key
 * Wallet
 * Credit card (1–2 only)
@@ -9,7 +8,6 @@ IDENTIFICATION & MONEY
 * Emergency contact card
 
 ESSENTIALS
-
 * Comfortable walking shoes
 * Backup sweatshirt
 * Hoodie/light jacket
@@ -22,7 +20,6 @@ ESSENTIALS
 * Keys
 
 NOTE-TAKING
-
 * Spiral notebook
 * Mechanical pencil
 * Extra pencil lead
@@ -33,7 +30,6 @@ NOTE-TAKING
 * Sticky notes
 
 PRINTED MATERIALS
-
 * DEF CON venue map
 * Hotel map
 * Las Vegas Strip map
@@ -44,7 +40,6 @@ PRINTED MATERIALS
      * Emergency phone numbers
 
 TECHNOLOGY
-
 * Temporary phone (GrapheneOS)
 * ThinkPad (Qubes OS)
 * Laptop charger
@@ -68,7 +63,6 @@ TECHNOLOGY
 * meshtastic/requium nodes X4
 
 POWER
-
 * 20,000–30,000 mAh power bank
 * USB-C charging cable
 * Lightning cable (if needed)
@@ -77,21 +71,22 @@ POWER
 * Extension cord (optional)
 
 NETWORKING
-
 * Business card
 * GitHub QR code
 
 TOOLS
-
 * sandwitch bags
 * Small flashlight
 * normal flashlight
+     * uv capable, 500 lumen minimum, 
 * Mini screwdriver kit
 * Velcro cable ties
 * Zip ties
 * Small ruler
 * Lens/glass cleaning cloth
 * Glass cleaning alcohol wipes
+* wire stripper
+* 
 
 HYDRATION & FOOD
 
