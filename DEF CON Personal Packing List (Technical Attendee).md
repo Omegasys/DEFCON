@@ -89,7 +89,6 @@ TOOLS
 * 
 
 HYDRATION & FOOD
-
 * Refillable water bottle
 * Electrolyte packets
 * Protein bars
@@ -102,7 +101,6 @@ HYDRATION & FOOD
 * Cough drops
 
 HEALTH & HYGIENE
-
 * Hand sanitizer
 * Lip balm
 * Sunscreen
@@ -115,7 +113,6 @@ HEALTH & HYGIENE
 * Wet wipes
 
 COMFORT
-
 * Comfortable walking shoes
 * Extra socks
 * Ear plugs
@@ -123,7 +120,6 @@ COMFORT
 * Swimsuit
 
 SWAG & SOUVENIRS
-
 * Stickers to trade
 * Challenge coins (optional)
 * Pins
@@ -131,7 +127,6 @@ SWAG & SOUVENIRS
 * Empty reusable shopping bag
 
 SOFTWARE — INSTALL BEFORE LEAVING
-
 * Offline maps
 * PDF reader
 * Notes application
@@ -147,7 +142,6 @@ SOFTWARE — INSTALL BEFORE LEAVING
 * System fully updated
 
 PHONE APPS
-
 * Offline maps
 * Camera
 * Flashlight
@@ -155,7 +149,6 @@ PHONE APPS
 * Weather app
 
 SAFETY REMINDERS
-
 * Stay hydrated.
 * Lock devices when unattended.
 * Use USB data blockers when charging from public ports.
@@ -166,7 +159,6 @@ SAFETY REMINDERS
 * Keep backup devices and storage separate from primary equipment.
 
 FINAL CHECK BEFORE LEAVING
-
 * Government-issued ID
 * Wallet
 * Hotel reservation information
